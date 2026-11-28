@@ -1,0 +1,12 @@
+# модели скачивает prepare_data.py, модель знаков получается в ноутбуке
+models/
+punct_model/
+# результаты выполнения ноутбука
+postprocess.py
+postprocessed.csv
+*.png
+# записи голоса учеников – персональные данные, только на школьном носителе
+data/phrases_group/
+data/asr_group.csv
+.ipynb_checkpoints/
+__pycache__/
